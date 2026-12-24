@@ -9,9 +9,9 @@ Este repositório tem só os arquivos de instalação e de atualização. O cód
 - Windows 10 ou 11, 64 bits.
 - Uma conta Microsoft que tenha o **Minecraft: Java Edition**. O Nexora confere isso nos serviços oficiais e não abre sem ela.
 
-## Situação do login
+## Login
 
-O Nexora aguarda a aprovação do aplicativo pela Mojang. Até ela sair, o login para na etapa "Minecraft Services" e **não dá para jogar com a versão pública**. Este aviso sai daqui quando for liberado.
+O login é feito no navegador, com a sua conta Microsoft. O launcher nunca vê a sua senha. As versões publicadas são de teste.
 
 ## Atualizações
 
