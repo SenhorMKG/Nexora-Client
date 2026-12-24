@@ -11,7 +11,7 @@ Este repositório tem só os arquivos de instalação e de atualização. O cód
 
 ## Login
 
-O login é feito no navegador, com a sua conta Microsoft. O launcher nunca vê a sua senha. As versões publicadas são de teste.
+O login é feito no navegador, com a sua conta Microsoft. O launcher nunca vê a sua senha.
 
 ## Atualizações
 
