@@ -1,0 +1,211 @@
+{
+  "schema": 2,
+  "product": "nexora-client",
+  "channel": "beta",
+  "version": "1.0.0-beta.13",
+  "minVersion": "1.0.0-beta.1",
+  "released": "2026-12-24T00:30:02Z",
+  "notes": "Perfis com foto, GIF ou WebP animado, nome e assinatura opcional, compartilhados em um único arquivo zip.\nTexturas e pastas com a letra do Minecraft, todas as cores e estilos.\nImagem da pasta de texturas escolhida pelo computador.\nDiscord: seu perfil mostra o Nexora Client, no launcher e dentro do jogo, com o nome e a imagem do servidor.\nForge: configurações de vídeo do Nexora, com shaders, texturas conectadas, luzes dinâmicas e céus, sem precisar do OptiFine.\nCliques rápidos não travam mais, o inventário fica no meio com efeitos de poção e o desenho de chunks por região voltou a funcionar.",
+  "package": {
+    "name": "nexora-update-1.0.0-beta.13.zip",
+    "url": "https://github.com/SenhorMKG/Nexora-Client/releases/download/v1.0.0-beta.13/nexora-update-1.0.0-beta.13.zip",
+    "sha256": "d58907bb63a43ecf53551c812776bfbcf1fb68a1f94b0b942b221523971ca10a",
+    "size": 14155828
+  },
+  "components": [
+    {
+      "id": "nucleo",
+      "name": "Núcleo do client"
+    },
+    {
+      "id": "fabric",
+      "name": "Client para Fabric"
+    },
+    {
+      "id": "forge",
+      "name": "Client para Forge"
+    },
+    {
+      "id": "launcher",
+      "name": "Launcher"
+    },
+    {
+      "id": "atualizador",
+      "name": "Atualizador"
+    },
+    {
+      "id": "documentos",
+      "name": "Licenças e documentos"
+    }
+  ],
+  "files": [
+    {
+      "path": "LEIA-ME.txt",
+      "sha256": "fe4a23d94bdb9d4dd74e25c4beaa87d56094e7c0537942c677e98462932b79df",
+      "size": 410,
+      "component": "documentos"
+    },
+    {
+      "path": "Nexora.exe",
+      "sha256": "55ca4e87421e87e9476c7cd3da55fe76fecc63345b9dd09ccae78abe365e25ac",
+      "size": 14027776,
+      "component": "launcher"
+    },
+    {
+      "path": "app/mods/fabric/nexora-core-1.0.0-beta.13.jar",
+      "sha256": "272eaeb3aba0eb1fdc265626260e373c6e5c22e5e0313d697a7387c54df2f0b7",
+      "size": 468925,
+      "component": "fabric"
+    },
+    {
+      "path": "app/mods/fabric/nexora-discord-1.0.0-beta.13.jar",
+      "sha256": "b709474e64253725a7761a9c7408e166c40d995a09923df883def0e9dcf457cc",
+      "size": 6225,
+      "component": "fabric"
+    },
+    {
+      "path": "app/mods/fabric/nexora-fps-1.0.0-beta.13.jar",
+      "sha256": "ff7d061f95e0e206461d203961ce472395a61de7443bf01a48ae7b638a5a0e24",
+      "size": 18290,
+      "component": "fabric"
+    },
+    {
+      "path": "app/mods/fabric/nexora-hud-1.0.0-beta.13.jar",
+      "sha256": "46f52e78105d60fa7523413c3efec3f8a533aa1958db10f18757126e78979edb",
+      "size": 111571,
+      "component": "fabric"
+    },
+    {
+      "path": "app/mods/fabric/nexora-motion-blur-1.0.0-beta.13.jar",
+      "sha256": "8827678b71df8652978a8fc9269e76ce817a4bc588f65acd3c27a0b8f470fbc1",
+      "size": 14857,
+      "component": "fabric"
+    },
+    {
+      "path": "app/mods/fabric/nexora-nametags-1.0.0-beta.13.jar",
+      "sha256": "844a6c5f7e4466fa1bc5c765d4c44ef2e446eaa959c79b6ffd9adc8913b2072e",
+      "size": 22581,
+      "component": "fabric"
+    },
+    {
+      "path": "app/mods/fabric/nexora-performance-1.0.0-beta.13.jar",
+      "sha256": "8f15506aac2f4330311d5846d9d8dd386795ab1891324a0a8e62816e10da9788",
+      "size": 49686,
+      "component": "fabric"
+    },
+    {
+      "path": "app/mods/fabric/nexora-perspective-1.0.0-beta.13.jar",
+      "sha256": "e2ef5255637d1877dbeda697336c75d2c15d257ccac8d2d719c2457ff26998ca",
+      "size": 5982,
+      "component": "fabric"
+    },
+    {
+      "path": "app/mods/fabric/nexora-sharpness-1.0.0-beta.13.jar",
+      "sha256": "45ccd2f569e73777319631a5c00d71ca0b4a3544e8dd43ab78339258ff921ed9",
+      "size": 4525,
+      "component": "fabric"
+    },
+    {
+      "path": "app/mods/fabric/nexora-textures-1.0.0-beta.13.jar",
+      "sha256": "afb0d7fc350310c34cb294a7047bd586afdf8ff697533eda3b43ce05834fe41a",
+      "size": 48640,
+      "component": "fabric"
+    },
+    {
+      "path": "app/mods/fabric/nexora-title-1.0.0-beta.13.jar",
+      "sha256": "c30ea186b10a3e32023d776d97bc8cf2aa342d909ea9ffc051b88239d53129ce",
+      "size": 23083,
+      "component": "fabric"
+    },
+    {
+      "path": "app/mods/fabric/nexora-tweaks-1.0.0-beta.13.jar",
+      "sha256": "d89ef8ce90df287266a5d759832b5de71fb011978c4624846e749d59dda012ed",
+      "size": 52773,
+      "component": "fabric"
+    },
+    {
+      "path": "app/mods/fabric/nexora-zoom-1.0.0-beta.13.jar",
+      "sha256": "5f67b9447b6c8b18b9bf44a3c38cbbd524f81e6d5b186bfff2d0b6fb259cef92",
+      "size": 5778,
+      "component": "fabric"
+    },
+    {
+      "path": "app/mods/forge/nexora-forge-1.0.0-beta.13.jar",
+      "sha256": "7b48729cba4c0669cd788dd52cf98c0520327cb7729b1589c77bfdd361937bdf",
+      "size": 2918424,
+      "component": "forge"
+    },
+    {
+      "path": "licenses/ASM-BSD.txt",
+      "sha256": "3d590b383ac641d856851775ed49145923207961efa6a8230393505f747a53c7",
+      "size": 1572,
+      "component": "documentos"
+    },
+    {
+      "path": "licenses/AVISOS-DE-TERCEIROS.txt",
+      "sha256": "ede59618d9b1ce0d9f90ef578a109b4c3bf21b0c93ec545cb5e6fde831abf933",
+      "size": 3267,
+      "component": "documentos"
+    },
+    {
+      "path": "licenses/Go-runtime-BSD-3-Clause.txt",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad",
+      "size": 1453,
+      "component": "documentos"
+    },
+    {
+      "path": "licenses/Guava-Gson-Apache-2.0.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358,
+      "component": "documentos"
+    },
+    {
+      "path": "licenses/LunarClient-ServerMappings-MIT.txt",
+      "sha256": "39a345e50bba5d9f19281c4dd5d5c79d77ca96af781ca5347c066fa50ac50786",
+      "size": 1072,
+      "component": "documentos"
+    },
+    {
+      "path": "licenses/Microsoft-WebView2-SDK-BSD-3-Clause.txt",
+      "sha256": "0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55",
+      "size": 1487,
+      "component": "documentos"
+    },
+    {
+      "path": "licenses/Mixin-MIT.txt",
+      "sha256": "8f71659370c5268d9a1dc962a46232540e8fca63462586d8efaa95aab492a208",
+      "size": 1046,
+      "component": "documentos"
+    },
+    {
+      "path": "licenses/go-webview2-MIT.txt",
+      "sha256": "3f10f3374cf30076196eb239667ce6063c64e4275afd2b397f6343f69676bb79",
+      "size": 1117,
+      "component": "documentos"
+    },
+    {
+      "path": "licenses/go-winloader-ISC.txt",
+      "sha256": "5dd7f3cdb5d4270495fa5475adf81791fc3032a6ccae74b38f774eaa60831b21",
+      "size": 761,
+      "component": "documentos"
+    },
+    {
+      "path": "licenses/golang.org-x-image-BSD-3-Clause.txt",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad",
+      "size": 1453,
+      "component": "documentos"
+    },
+    {
+      "path": "licenses/golang.org-x-sys-BSD-3-Clause.txt",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad",
+      "size": 1453,
+      "component": "documentos"
+    },
+    {
+      "path": "nexora-updater.exe",
+      "sha256": "86eb5ceea9a6e345070858f919f3bc05f4cbcdb6d403b12ed7c6b13823b59d32",
+      "size": 4749312,
+      "component": "atualizador"
+    }
+  ]
+}
