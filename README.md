@@ -13,6 +13,12 @@ Este repositório tem só os arquivos de instalação e de atualização. O cód
 
 O login é feito no navegador, com a sua conta Microsoft. O launcher nunca vê a sua senha.
 
+## Capas, amigos e o logo
+
+Essas partes usam o serviço online do Nexora. Ele recebe o UUID da conta e uma prova de que ela é original, nunca a senha ou o token. Guarda a capa que você usa, a lista de amigos, os grupos e as mensagens, que não são criptografadas de ponta a ponta. O servidor em que você joga não é enviado.
+
+Para desligar ou apagar os seus dados: **Configurações > Amigos e privacidade** no launcher.
+
 ## Atualizações
 
 O launcher procura e baixa as atualizações sozinho, em segundo plano. Elas só são aplicadas com o Minecraft fechado, sem você clicar em nada. Mundos, texturas, contas e configurações não são alterados.
