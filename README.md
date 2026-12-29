@@ -6,6 +6,8 @@
 
 O **Nexora** é um client de Minecraft 1.8.9 feito para quem joga PvP. A promessa é simples: **muito FPS e muita fluidez no seu jogo**, com os mods de PvP que você usa em toda partida e um visual do seu jeito.
 
+Já usa outro client? O Nexora **importa as suas configurações do Lunar Client e do Badlion Client**, e você continua jogando do jeito que está acostumado.
+
 Funciona no **Fabric** e no **Forge**, com launcher próprio para Windows.
 
 ### [Baixar o Nexora Client](https://github.com/SenhorMKG/Nexora-Client/releases)
@@ -41,6 +43,14 @@ Na versão 1.3.5, o ganho sobre a versão anterior do próprio Nexora foi este:
 
 Cada mod liga e desliga sozinho. Confira as regras do servidor antes de usar.
 
+## Vindo do Lunar ou do Badlion
+
+Em **Configurações > Importar configurações**, o launcher encontra os seus perfis e converte cada opção para a do Nexora.
+
+- **O que vem:** sensibilidade, teclas, FOV, zoom, câmera livre, mira, HUDs com lugar e tamanho, visual e vídeo.
+- **Você confere antes:** o resumo mostra o que fica igual, o que é aproximado e o que não tem equivalente.
+- **Sem risco:** tudo vai para um perfil novo, e dá para voltar ao de antes. Os arquivos do Lunar e do Badlion só são lidos.
+
 ## Do seu jeito
 
 - **Editor de HUD:** arraste, agrupe, mude o tamanho e as cores de cada elemento.
@@ -49,6 +59,8 @@ Cada mod liga e desliga sozinho. Confira as regras do servidor antes de usar.
 - **Fundo do launcher** com a sua imagem ou GIF.
 - **Player de mídia:** a música que toca no Windows, dentro do jogo.
 - **Perfis:** os mesmos ajustes no Fabric e no Forge, com opção de compartilhar com os amigos.
+- **Texturas por código:** envie uma textura ou uma pasta inteira para um amigo com um código de resgate.
+- **Sensibilidade do mouse** com multiplicador próprio e calibração, sem aceleração.
 - **Amigos e grupos** com conversa, direto no launcher.
 
 ## Para jogar
