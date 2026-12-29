@@ -2,15 +2,15 @@
   "schema": 2,
   "product": "nexora-client",
   "channel": "stable",
-  "version": "1.3.10",
+  "version": "1.3.11",
   "minVersion": "1.3.7",
-  "released": "2026-12-28T00:20:53Z",
-  "notes": "Corrige o resgate de pastas que tinham um atalho ou programa dentro de alguma textura.",
+  "released": "2026-12-29T01:43:21Z",
+  "notes": "Importe as suas configurações do Lunar Client e do Badlion Client, com resumo antes e opção de voltar atrás.",
   "package": {
-    "name": "nexora-update-1.3.10.zip",
-    "url": "https://github.com/SenhorMKG/Nexora-Client/releases/download/v1.3.10/nexora-update-1.3.10.zip",
-    "sha256": "f451d22b0e958d1b1b0072d041d44b625257c5d29aaf5616ac23f241b43ff707",
-    "size": 16392810
+    "name": "nexora-update-1.3.11.zip",
+    "url": "https://github.com/SenhorMKG/Nexora-Client/releases/download/v1.3.11/nexora-update-1.3.11.zip",
+    "sha256": "8dafd9a876b6693def27ec4705212571f43560cbc5eb9d581c1fc43b7f7443ec",
+    "size": 16576559
   },
   "components": [
     {
@@ -47,98 +47,98 @@
     },
     {
       "path": "Nexora.exe",
-      "sha256": "26cc51428bd65b7e7d91a03d4fdc2f49b428b6e7bd1bab93ccd478387728bda2",
-      "size": 15912448,
+      "sha256": "25b954f0d2ebc191ea7f208556183075c29db2af4f907add827e9c0279dee96a",
+      "size": 16386048,
       "component": "launcher"
     },
     {
-      "path": "app/mods/fabric/nexora-capes-1.3.10.jar",
-      "sha256": "867fad8c2660ea06bd61c85056b60ce8331ab99fc663a966bd1afede04459cf9",
-      "size": 43820,
+      "path": "app/mods/fabric/nexora-capes-1.3.11.jar",
+      "sha256": "9b48634b41bfda6b4231adc5253a2ed8bea869990124ba80103f3f5a8c82e0f7",
+      "size": 43416,
       "component": "fabric"
     },
     {
-      "path": "app/mods/fabric/nexora-core-1.3.10.jar",
-      "sha256": "fbfda1b534609af33cb08cf6e9f9cb62eb3e24db676bc8bc60bd150529e8e0aa",
-      "size": 516363,
+      "path": "app/mods/fabric/nexora-core-1.3.11.jar",
+      "sha256": "2934c2c16aa754da49d0c0d2f1ec607a5be2816686826c976bca86def8e8c9cc",
+      "size": 516362,
       "component": "fabric"
     },
     {
-      "path": "app/mods/fabric/nexora-discord-1.3.10.jar",
-      "sha256": "38b94a2e963d1cb586316cc53deee938eb9b9c758340894fdd5fd53f254561d3",
-      "size": 6217,
+      "path": "app/mods/fabric/nexora-discord-1.3.11.jar",
+      "sha256": "58c6ff17ec80c77c529f3acb0cc985c213d1fcf3e9f58a6754407c78acaedb4a",
+      "size": 6216,
       "component": "fabric"
     },
     {
-      "path": "app/mods/fabric/nexora-fps-1.3.10.jar",
-      "sha256": "107a3d0411685e6efc9bc845740956b01d215142269baed8489a13ceeb51eed2",
-      "size": 18297,
+      "path": "app/mods/fabric/nexora-fps-1.3.11.jar",
+      "sha256": "7f45f820defe403fd782410517ad15d6e81fd24415ba0e83b0c5d523b9db6078",
+      "size": 18296,
       "component": "fabric"
     },
     {
-      "path": "app/mods/fabric/nexora-hud-1.3.10.jar",
-      "sha256": "e14f4a692ebdb3ef981f462aad908495fbdbc88de585a59f18125f9346480819",
+      "path": "app/mods/fabric/nexora-hud-1.3.11.jar",
+      "sha256": "d3ec9df87aabfcd80067449cdc05be1de9c34398bf72da42c3bba591d2cafec7",
       "size": 211183,
       "component": "fabric"
     },
     {
-      "path": "app/mods/fabric/nexora-motion-blur-1.3.10.jar",
-      "sha256": "1529584420fc1041e04c951128259d9e9719d7930cb809f40a65d02470dc1769",
-      "size": 15288,
+      "path": "app/mods/fabric/nexora-motion-blur-1.3.11.jar",
+      "sha256": "9350fb184192d9698b5cf5f5c306ef031ddf323fa4a87751f0acb877ff263a91",
+      "size": 15287,
       "component": "fabric"
     },
     {
-      "path": "app/mods/fabric/nexora-nametags-1.3.10.jar",
-      "sha256": "4d37043c3c56e7714b6a805efd5d9570a66ae85283320e189b4e0c31a1b6173e",
-      "size": 40840,
+      "path": "app/mods/fabric/nexora-nametags-1.3.11.jar",
+      "sha256": "1e96b1e302cef00893fe8c5d9609f80218f571484274d034170719f77eaa21dd",
+      "size": 40839,
       "component": "fabric"
     },
     {
-      "path": "app/mods/fabric/nexora-performance-1.3.10.jar",
-      "sha256": "4580d8da4beca685de670eb22398fd4ad444049c3f30be1843386dd1c47a3c03",
+      "path": "app/mods/fabric/nexora-performance-1.3.11.jar",
+      "sha256": "60b9a9a383de0bed8fd361614b9c8c38dabc0c47afee33c2067120c47b08b2a9",
       "size": 69050,
       "component": "fabric"
     },
     {
-      "path": "app/mods/fabric/nexora-perspective-1.3.10.jar",
-      "sha256": "a9901d7c68fc758ba40c00970f1671ff6cd56048d0b110f790fbf41515fdaad8",
-      "size": 5929,
+      "path": "app/mods/fabric/nexora-perspective-1.3.11.jar",
+      "sha256": "d48712a23c7fc968820c6ee5b40bbf64b9e5e1a0fbb674c29d1509b2ffbe861b",
+      "size": 5928,
       "component": "fabric"
     },
     {
-      "path": "app/mods/fabric/nexora-sharpness-1.3.10.jar",
-      "sha256": "27047535dda06edd560e031b720b2d74575aae2a76e9afc652ad4c9fb4f88a9d",
+      "path": "app/mods/fabric/nexora-sharpness-1.3.11.jar",
+      "sha256": "066cd99d8db590e79f3d5f2c6003677d404699b9bb62bf15c9fd7abc5baf1250",
       "size": 4482,
       "component": "fabric"
     },
     {
-      "path": "app/mods/fabric/nexora-textures-1.3.10.jar",
-      "sha256": "f543791efa4f5460523c7edc126b7db373669f3271d8f1ee7950fe63ea9fa79b",
-      "size": 107076,
+      "path": "app/mods/fabric/nexora-textures-1.3.11.jar",
+      "sha256": "7f5af62d420f439102d56d17bd1ba56a95473a0ab72497af49b2841636696ac7",
+      "size": 107075,
       "component": "fabric"
     },
     {
-      "path": "app/mods/fabric/nexora-title-1.3.10.jar",
-      "sha256": "0bfa50e869106be9bac31c8200acdb72a5b65a19137b99eef54cf81100dfb068",
+      "path": "app/mods/fabric/nexora-title-1.3.11.jar",
+      "sha256": "14dee4b51dc24b47b20da6b7c98f6f7ef813763168267db37e168f46f4253fbf",
       "size": 19495,
       "component": "fabric"
     },
     {
-      "path": "app/mods/fabric/nexora-tweaks-1.3.10.jar",
-      "sha256": "2a6f1e5060c3bba6ffc4f02aec2cbd9e6063fabe5318c29c5ba7c15ca652c0e8",
+      "path": "app/mods/fabric/nexora-tweaks-1.3.11.jar",
+      "sha256": "e3c18260cf5548795ea1918742dc5644f65e598504c4bd67e14ee9c902b7e961",
       "size": 111884,
       "component": "fabric"
     },
     {
-      "path": "app/mods/fabric/nexora-zoom-1.3.10.jar",
-      "sha256": "e077a924bc61e4dda1b30ca27dd3a32407cf2dc3d4c92fa0d89acd24384cb862",
+      "path": "app/mods/fabric/nexora-zoom-1.3.11.jar",
+      "sha256": "b4232e55be0271805c81e26c68f445a9b74224f02e88e405ac8f042a981d0c13",
       "size": 6332,
       "component": "fabric"
     },
     {
-      "path": "app/mods/forge/nexora-forge-1.3.10.jar",
-      "sha256": "aecbbc7d4f29c59e7aba9b152b147150490795c95e73cd36e68900ca74c79090",
-      "size": 3300836,
+      "path": "app/mods/forge/nexora-forge-1.3.11.jar",
+      "sha256": "1678e4e5547073d9fe01b13696580b7090d37e96f05ad0c85308085cdcaa5d7a",
+      "size": 3300429,
       "component": "forge"
     },
     {
@@ -209,7 +209,7 @@
     },
     {
       "path": "nexora-updater.exe",
-      "sha256": "f8877279c77f8d55aa4f7f8a8edf1e2c844af8ce63a3c2d3c08003fbef822e97",
+      "sha256": "95e77632bae0beae359d373862d4cad2e41f22e5635031b0ba0390f65404a659",
       "size": 5658112,
       "component": "atualizador"
     }
